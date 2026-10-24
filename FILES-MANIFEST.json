@@ -1,0 +1,78 @@
+[
+ {
+  "path": ".gitattributes",
+  "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+ },
+ {
+  "path": "DATA-MANIFEST.json",
+  "sha256": "7439b21fed8d45fd3f7b36df6c02b488d45b89b6c64ece4755ad6bb8b1cae28b"
+ },
+ {
+  "path": "README.md",
+  "sha256": "b73ce67ca07284e986529e5b1721e1ff609deeffa49c5a0b44491cd8beb7c737"
+ },
+ {
+  "path": "oracle/evidence/deep-552/REPLAY-CERT.md",
+  "sha256": "02019e219b9518ec08641907203482aeba4a4b466d5d509047bb99e8eb4dc3b3"
+ },
+ {
+  "path": "oracle/evidence/deep-552/VAULT-README.md",
+  "sha256": "3f15b9fbc8d59cfe6c19b6b6510887758c9f18d2a02f55fa6607e7923e3a6348"
+ },
+ {
+  "path": "oracle/evidence/deep-552/boza_2409.12770.txt",
+  "sha256": "2cc415efe1f5a60845f30d8e5abc2e6a833c4d0d0bdae17fee9205702b139280"
+ },
+ {
+  "path": "oracle/evidence/deep-552/check_cover.py",
+  "sha256": "a7ba2d57a017eb71c86bb7ec0486d1b6d6579bc6caaf8e3b07c10eb7178bf810"
+ },
+ {
+  "path": "oracle/evidence/deep-552/check_witness.py",
+  "sha256": "2f46b34e832dc26fc806b22fdb0e013d96f17cfb9deb20f22690c2a5fdd55570"
+ },
+ {
+  "path": "oracle/evidence/deep-552/cubes_e.py",
+  "sha256": "a98e41e3058a3958152bf560951a276b0a2d03db4137c01803380bf25d45ef03"
+ },
+ {
+  "path": "oracle/evidence/deep-552/decode.py",
+  "sha256": "4dd0e2654b74edd9372ad09f7df32a3032419a11e6e98cc4330d1221ef672375"
+ },
+ {
+  "path": "oracle/evidence/deep-552/enc552.py",
+  "sha256": "52ceb45f56dfbb201e62add56bd5b3cc9966f548571531b4868db2760456ff6c"
+ },
+ {
+  "path": "oracle/evidence/deep-552/enc552b.py",
+  "sha256": "73ea22cf5e888e19064862a123ed67f2b126b7226f9366c0a94d1131da1741d5"
+ },
+ {
+  "path": "oracle/evidence/deep-552/enc552c.py",
+  "sha256": "103b9d8b0836a0ce4fa07948254881d8e299310cf2866c221433c49f71510852"
+ },
+ {
+  "path": "oracle/evidence/deep-552/enc552d.py",
+  "sha256": "b3ae5e3945cde4195e03cf325e6bbd4a894be341a9a98dd0f6955f61d0f09771"
+ },
+ {
+  "path": "oracle/evidence/deep-552/enc552e.py",
+  "sha256": "555858a5d3ec0072fac0bd12c415fe299714c5abbea2af958cb477e3485f0193"
+ },
+ {
+  "path": "oracle/evidence/deep-552/polarity_lower.py",
+  "sha256": "547ee685bb24f96f5acc3035dcb8a99a15f9b4daec5cfa5011c6fddd0031468e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/polarity_search.py",
+  "sha256": "eb264182fc0354c7e0b489d1b513fab2da6204782204be6040cfcbca53830ebc"
+ },
+ {
+  "path": "oracle/evidence/deep-552/test_enc_c.py",
+  "sha256": "0f72082243a89aa861e88fe30bbfc15134bc5718c3a3375f845c0075e8d3f005"
+ },
+ {
+  "path": "oracle/evidence/deep-552/verify_cubes.py",
+  "sha256": "d032b6e0a3b04e88907a59bd6aec2505793f3200a582b2d9cc4d8654ca6dc216"
+ }
+]
